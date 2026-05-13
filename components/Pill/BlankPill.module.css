@@ -1,0 +1,23 @@
+.blankPill {
+  display: flex;
+  width: 3.125vw;
+  height: 1.875vw;
+  padding: var(--gaps-gap-none, 0) 0 var(--gaps-gap-none, 0)
+    var(--unit-numb-none, 0);
+  justify-content: center;
+  align-items: center;
+  gap: 0.3125vw;
+  border-radius: var(--radius-radi-full, 999px);
+  border: 4px solid var(--border-decorative-neutral, #ebe8ff);
+  background: var(--surface-background-card, #fff);
+}
+.label {
+  overflow: hidden;
+  color: var(--text-primary, #2d2c59);
+  text-overflow: ellipsis;
+  font-family: "Atkinson Hyperlegible";
+  font-size: 0.78125vw;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 0.9375vw;
+}

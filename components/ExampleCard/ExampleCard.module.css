@@ -1,0 +1,24 @@
+.card {
+    border: 1px solid #ccc;
+    padding: var(--alias-numbers-gaps-gap-04-m);
+    font-size: var(--primitives-text-font-size-1);
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    transition: all 0.2s ease-in-out;
+}
+
+/* Variante di layout via classe */
+.inline {
+    flex-direction: row;
+    align-items: center;
+}
+
+/* Responsive layout automatico da media query */
+@media (min-width: 768px) {
+    .card {
+        padding: var(--alias-numbers-gaps-gap-06-l);
+        font-size: var(--primitives-text-font-size-2);
+    }
+}

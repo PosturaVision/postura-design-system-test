@@ -1,0 +1,57 @@
+
+.button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  border-radius: var(--alias-numbers-radius-radi-01-xs);
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+  background-color: var(--semantics-colors-surface-button-brand-default);
+}
+
+/* Varianti colore */
+.primary {
+  background-color: var(--semantics-colors-surface-button-brand-default);
+  color: var(--semantics-colors-text-primary);
+}
+
+.secondary {
+  background-color: var(--color-secondary);
+  color: white;
+}
+
+.ghost {
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+}
+
+/* Varianti dimensione */
+.sm {
+  padding: var(--alias-numbers-gaps-gap-01-xs);
+  font-size: var(--primitives-text-font-size-1);
+}
+
+.md {
+  padding: var(--alias-numbers-gaps-gap-02-s);
+  font-size: var(--primitives-text-font-size-2);
+}
+
+.lg {
+  padding: var(--spacing-md) var(--spacing-lg);
+  font-size: var(--font-size-xl);
+}
+
+/* Stato */
+.disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+@media (min-width: 768px) {
+  .button {
+    background-color: red;
+    padding: var(--spacing-md);
+    font-size: var(--font-size-lg);
+  }
+}

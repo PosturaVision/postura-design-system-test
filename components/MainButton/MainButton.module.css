@@ -1,0 +1,348 @@
+.button {
+  display: flex;
+  margin-left: auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.625vw;
+  transition: all 0.15s;
+  height: 2.5vw;
+  min-width: 2.5vw;
+  cursor: pointer;
+  padding: 0;
+  outline: none;
+  position: relative;
+  border: none;
+  font-family: "Atkinson Hyperlegible";
+  font-size: 0.78125vw;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 0.9375vw;
+  white-space: nowrap;
+}
+
+.withLabel {
+  width: auto;
+  gap: 0.3125vw;
+  padding: 0.3125vw 1.25vw 0.3125vw 0.625vw;
+}
+
+.labelOnly {
+  width: auto;
+  padding: 0.3125vw 1.25vw;
+}
+
+.iconOnTheRight {
+  padding: 0.3125vw 0.625vw 0.3125vw 1.25vw;
+}
+
+.full {
+  width: 100%;
+  justify-content: center;
+}
+.half {
+  width: 50%;
+}
+/* =========================
+     PRIMARY (MAIN)
+     ========================= */
+/* Base */
+.primary {
+  background: var(--surface-button-brand-default, #6d69f2);
+  color: #fff;
+}
+.primary svg path {
+  fill: #fff;
+}
+/* Hover */
+.primary.hover,
+.primary:where(:hover, :focus-visible) {
+  background: var(--surface-button-brand-hover, #9491f6);
+}
+/* Focused */
+.primary.focused,
+.primary:focus-visible {
+  background: var(--surface-button-brand-focused, #4742ed);
+}
+/* Disabled */
+.primary.disabled {
+  background: var(--surface-button-brand-disabled, #bbb9fa);
+  cursor: not-allowed;
+}
+
+/* =========================
+     SECONDARY
+  ========================= */
+.secondary {
+  background: var(--surface-button-secondary-default, #e567a6);
+  color: #fff;
+}
+.secondary svg path {
+  fill: #fff;
+}
+.secondary.hover,
+.secondary:where(:hover, :focus-visible) {
+  background: var(--surface-button-secondary-hover, #ec8cbc);
+}
+.secondary.focused,
+.secondary:focus-visible {
+  background: var(--surface-button-secondary-focused, #dd4390);
+}
+.secondary.disabled {
+  background: var(--surface-button-secondary-disabled, #f3b1d2);
+  cursor: not-allowed;
+}
+
+/* =========================
+     negative (DANGER)
+  ========================= */
+.negative {
+  background: var(--surface-button-danger-default, #eb5e5e);
+  color: #fff;
+}
+.negative svg path {
+  fill: #fff;
+}
+.negative.hover,
+.negative:where(:hover, :focus-visible) {
+  background: var(--surface-button-danger-hover, #f18485);
+}
+.negative.focused,
+.negative:focus-visible {
+  background: var(--surface-button-danger-focused, #e43939);
+}
+.negative.disabled {
+  background: var(--surface-button-danger-disabled, #f6abab);
+  cursor: not-allowed;
+}
+
+/* =========================
+     positive (POSITIVE)
+  ========================= */
+.positive {
+  background: var(--surface-button-positive-default, #13bf91);
+  color: #fff;
+}
+.positive svg path {
+  fill: #fff;
+}
+.positive.hover,
+.positive:where(:hover, :focus-visible) {
+  background: var(--surface-button-positive-hover, #62d9b9);
+}
+.positive.focused,
+.positive:focus-visible {
+  background: var(--surface-button-positive-focused, #109672);
+}
+.positive.disabled {
+  background: var(--surface-button-positive-disabled, #ace5d6);
+  cursor: not-allowed;
+}
+
+/* =========================
+     EDIT (WARNING)
+  ========================= */
+.warning {
+  background: var(--surface-button-warning-default, #e88c3c);
+  color: #fff;
+}
+.warning svg path {
+  fill: #fff;
+}
+.warning.hover,
+.warning:where(:hover, :focus-visible) {
+  background: var(--surface-button-warning-hover, #eda363);
+}
+.warning.focused,
+.warning:focus-visible {
+  background: var(--surface-button-warning-focused, #dc761c);
+}
+.warning.disabled {
+  background: var(--surface-button-warning-disabled, #f3ba89);
+  cursor: not-allowed;
+}
+
+/* =========================
+     TEXT (BLACK/BLUE)
+  ========================= */
+.text {
+  background: var(--surface-button-floating-default, #2d2c59);
+  color: #fff;
+}
+.text svg path {
+  fill: #fff;
+}
+.text.hover,
+.text:where(:hover, :focus-visible) {
+  background: var(--surface-button-floating-hover, #44428d);
+}
+.text.focused,
+.text:focus-visible {
+  background: var(--surface-button-floating-focused, #09090e);
+}
+.text.disabled {
+  background: var(--surface-button-disabled-default, #adacbf);
+  cursor: not-allowed;
+}
+
+/* =========================
+     GHOST OVERRIDES (DOPO LE BASE)
+  ========================= */
+/* ---- PRIMARY GHOST ---- */
+.primary.ghost {
+  background: transparent;
+  color: #6d69f2;
+}
+.primary.ghost svg path {
+  fill: #6d69f2;
+}
+.primary.ghost.hover,
+.primary.ghost:where(:hover, :focus-visible) {
+  background: #e3e2fd;
+}
+.primary.ghost.focused,
+.primary.ghost:focus-visible {
+  background: #bbb9fa;
+}
+.primary.ghost.disabled {
+  background: transparent;
+  color: #bbb9fa;
+  cursor: not-allowed;
+}
+.primary.ghost.disabled svg path {
+  fill: #bbb9fa;
+}
+
+/* ---- SECONDARY GHOST ---- */
+.secondary.ghost {
+  background: transparent;
+  color: #e567a6;
+}
+.secondary.ghost svg path {
+  fill: #e567a6;
+}
+.secondary.ghost.hover,
+.secondary.ghost:where(:hover, :focus-visible) {
+  background: var(--brand-secondary-colors-lite, #f9d7e8);
+}
+.secondary.ghost.focused,
+.secondary.ghost:focus-visible {
+  background: var(--brand-secondary-colors-light, #f3b1d2);
+}
+.secondary.ghost.disabled {
+  background: transparent;
+  color: #f3b1d2;
+  cursor: not-allowed;
+}
+.secondary.ghost.disabled svg path {
+  fill: #f3b1d2;
+}
+
+/* ---- negative GHOST ---- */
+.negative.ghost {
+  background: transparent;
+  color: #eb5e5e;
+}
+.negative.ghost svg path {
+  fill: #eb5e5e;
+}
+.negative.ghost.hover,
+.negative.ghost:where(:hover, :focus-visible) {
+  background: var(--functional-negative-colors-lite, #fad3d3);
+}
+.negative.ghost.focused,
+.negative.ghost:focus-visible {
+  background: var(--functional-negative-colors-light, #f6abab);
+}
+.negative.ghost.disabled {
+  background: transparent;
+  color: #f6abab;
+  cursor: not-allowed;
+}
+.negative.ghost.disabled svg path {
+  fill: #f6abab;
+}
+
+/* ---- positive GHOST ---- */
+.positive.ghost {
+  background: transparent;
+  color: #13bf91;
+}
+.positive.ghost svg path {
+  fill: #13bf91;
+}
+.positive.ghost.hover,
+.positive.ghost:where(:hover, :focus-visible) {
+  background: var(--functional-positive-colors-lite, #ace5d6);
+}
+.positive.ghost.focused,
+.positive.ghost:focus-visible {
+  background: var(--functional-positive-colors-light, #95e5d0);
+}
+.positive.ghost.disabled {
+  background: transparent;
+  color: #ace5d6;
+  cursor: not-allowed;
+}
+.positive.ghost.disabled svg path {
+  fill: #ace5d6;
+}
+
+/* ---- EDIT GHOST ---- */
+.warning.ghost {
+  background: transparent;
+  color: #e88c3c;
+}
+.warning.ghost svg path {
+  fill: #e88c3c;
+}
+.warning.ghost.hover,
+.warning.ghost:where(:hover, :focus-visible) {
+  background: var(--functional-warning-colors-lite, #fce9d9);
+}
+.warning.ghost.focused,
+.warning.ghost:focus-visible {
+  background: var(--functional-warning-colors-light, #f3ba89);
+}
+.warning.ghost.disabled {
+  background: transparent;
+  color: #f3ba89;
+  cursor: not-allowed;
+}
+.warning.ghost.disabled svg path {
+  fill: #f3ba89;
+}
+
+/* ---- TEXT GHOST ---- */
+.text.ghost {
+  background: transparent;
+  color: #2d2c59;
+}
+.text.ghost svg path {
+  fill: #2d2c59;
+}
+.text.ghost.hover,
+.text.ghost:where(:hover, :focus-visible) {
+  background: var(--surface-button-neutral-disabled, #efedff);
+}
+.text.ghost.focused,
+.text.ghost:focus-visible {
+  background: var(--surface-button-disabled-default, #adacbf);
+}
+.text.ghost.disabled {
+  background: transparent;
+  color: #adacbf;
+  cursor: not-allowed;
+}
+.text.ghost.disabled svg path {
+  fill: #adacbf;
+}
+
+.circle {
+  width: 2.5vw;
+  height: 2.5vw;
+  border-radius: 50%;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

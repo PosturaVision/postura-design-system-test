@@ -1,0 +1,184 @@
+.uploadCard {
+  display: flex;
+  width: 17vw;
+  padding: 0.1563vw 0.1563vw 0.1563vw 0.1563vw;
+  height: auto;
+  position: relative;
+  max-height: 3.125vw;
+  align-items: center;
+  gap: 0.625vw;
+  flex-shrink: 0;
+  border-radius: 0.625vw;
+  cursor: default;
+}
+
+.uploadCard--default {
+  border: 0.1563vw solid var(--border-card, #efedff);
+  background: var(--surface-Inverse, #fff);
+}
+
+.uploadCard--triggered {
+  border: 0.1563vw solid
+    var(--semantics-colors-border-interactive-brand, #6d69f2);
+  background: var(--surface-Inverse, #fff);
+}
+
+.uploadCard--active {
+  border: 0.1563vw solid
+    var(--semantics-colors-border-interactive-brand, #6d69f2);
+  background: var(--surface-background-background, #efedff);
+  box-shadow: 0vw 0.3125vw 0.7813vw 0vw var(--brand-brand-colors-light, #bbb9fa);
+}
+
+.uploadCard--hover {
+  border: 0.1563vw solid var(--border-decorative-brand, #bbb9fa);
+  background: var(--surface-background-background, #efedff);
+}
+
+.uploadCard--error {
+  border: 0.1563vw solid var(--border-decorative-negative, #f6abab);
+  background: var(--surface-Inverse, #fff);
+}
+
+.uploadCard--video {
+  border: 0.1563vw solid var(--border-card, #efedff);
+  background: var(--surface-Inverse, #fff);
+}
+
+.uploadCard--videoDurationError {
+  border: 0.1563vw solid var(--border-decorative-negative, #f6abab);
+}
+.uploadCard--disabled {
+  border: 0.1563vw solid var(--border-card, #efedff);
+  background: var(--surface-background-background-lite, #f6f5ff);
+}
+.uploadCard--uploading {
+  border: 0.1563vw solid var(--border-card, #efedff);
+  background: var(--surface-Inverse, #fff);
+}
+.uploadCard--uploaded {
+  border: 0.1563vw solid var(--border-card, #efedff);
+  background: var(--surface-Inverse, #fff);
+}
+
+.videoTitle {
+  overflow: hidden;
+  color: var(--text-primary, #2d2c59);
+  text-overflow: ellipsis;
+  font-family: "Atkinson Hyperlegible";
+  font-size: 0.7813vw;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 0.9375vw;
+  width: 100%;
+  height: auto;
+}
+
+.videoTip {
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  text-overflow: ellipsis;
+  font-family: "Atkinson Hyperlegible";
+  font-size: 0.625vw;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 0.7813vw;
+}
+
+.labels {
+  display: flex;
+  flex-direction: column;
+  gap: 0.0391vw;
+  width: 100%;
+}
+
+.videoLabel--default {
+  color: var(--text-neutral, #a19fcc);
+}
+.videoLabel--triggered {
+  color: var(--text-interactive-action, #6d69f2);
+}
+.videoLabel--active {
+  color: var(--text-interactive-action, #6d69f2);
+}
+.videoLabel--hover {
+  color: var(--text-interactive-action, #6d69f2);
+}
+.videoLabel--error {
+  color: var(--text-functional-negative, #eb5e5e);
+}
+.videoLabel--video {
+  color: var(--text-neutral, #a19fcc);
+}
+.videoLabel--disabled {
+  color: var(--text-neutral, #a19fcc);
+}
+
+.videoTitle--disabled {
+  color: var(--text-neutral, #a19fcc);
+}
+
+.videoThumbnail {
+  display: block;
+  width: 3.125vw;
+  height: 3.125vw;
+  object-fit: cover;
+  border-radius: 0.3125vw;
+}
+
+.statusLabel {
+  font-family: "Atkinson Hyperlegible";
+  font-size: 0.4688vw;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 0.625vw;
+  position: absolute;
+  left: 0.4688vw;
+}
+
+.statusLabel--video {
+  color: var(--text-functional-positive-focused, #109672);
+}
+
+.statusLabel--footerSuccess {
+  color: var(--text-functional-positive-focused, #109672);
+}
+
+.statusLabel--footerError {
+  color: var(--text-functional-negative-focused, #e43939);
+}
+.statusLabel--error {
+  color: var(--text-functional-negative-focused, #e43939);
+}
+.statusLabel--uploading {
+  color: var(--text-functional-neutral-focused, #5f8dfa);
+}
+.statusLabel--uploaded {
+  color: var(--text-functional-positive-focused, #109672);
+}
+
+.iconActions {
+  position: absolute;
+  right: 0.4688vw;
+}
+
+.progressContainer {
+  width: 100%;
+  height: 0.3125vw;
+  background: var(--surface-background-functional-neutral, #f6f5ff);
+  border-radius: 0.15625vw;
+  margin-top: 0.3125vw;
+  overflow: hidden;
+}
+
+.progressBar {
+  height: 100%;
+  background: var(--primary-color, #716df2);
+  border-radius: 0.15625vw;
+  transition: width 0.3s ease-in-out;
+}
+
+.uploadProgress {
+  margin-top: 0.3125vw;
+}

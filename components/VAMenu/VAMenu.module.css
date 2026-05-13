@@ -1,0 +1,79 @@
+.vamenuContainer {
+  position: relative;
+  display: inline-block;
+}
+
+.triggerContainer {
+  cursor: pointer;
+  display: inline-block;
+}
+
+.triggerContainer:hover {
+  opacity: 0.8;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  padding: 0.3125vw 0.625vw;
+  border: var(--unit-numb-002, 0.078125vw) solid var(--border-card, #ebe8ff);
+  border-radius: var(--radius-radi-03-m, 0.625vw);
+  background: var(--surface-Inverse, #fff);
+  color: var(--text-secondary, #8684bb);
+  font-family: "Atkinson Hyperlegible";
+  font-size: var(--unit-4-numb-0520, 0.78125vw);
+  font-weight: 400;
+  min-width: 8vw;
+  transition: all 0.2s ease;
+}
+
+.placeholder:hover {
+  border-color: var(--brand-brand-colors-main, #6d69f2);
+  background: var(--surface-background-background-lite, #f6f5ff);
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10000;
+  display: flex;
+  padding: 0.078125vw var(--gaps-gap-02-s, 0.3125vw) 0.625vw
+    var(--gaps-gap-02-s, 0.3125vw);
+  flex-direction: column;
+  width: 13.359375vw;
+  align-items: flex-start;
+  gap: 0.0244140625vw;
+  align-self: stretch;
+  border-radius: var(--radius-radi-03-m, 0.625vw);
+  border: var(--unit-numb-002, 0.078125vw) solid var(--border-card, #ebe8ff);
+  background: var(--surface-Inverse, #fff);
+  box-shadow: var(--unit-numb-none, 0) var(--unit-4-numb-028, 0.3125vw)
+    var(--unit-4-numb-0520, 0.78125vw) var(--unit-numb-none, 0)
+    var(--brand-brand-colors-light, #bbb9fa);
+  margin-top: 0.15625vw;
+  animation: slideDown 0.2s ease-out;
+}
+
+.menuOption {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: 100%;
+  border-radius: var(--radius-radi-02-s, 0.3125vw);
+  margin: 0.078125vw 0;
+}
+
+.menuOption:hover {
+  background-color: var(--surface-background-background-lite, #f6f5ff);
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5vw);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

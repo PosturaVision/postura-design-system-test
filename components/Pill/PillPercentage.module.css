@@ -1,0 +1,50 @@
+.pillPercentage {
+  display: flex;
+  width: 11.56vw; /* 296px / 25.6 */
+  height: var(--unit-4-numb-0936, 1.41vw); /* 36px / 25.6 */
+  padding: 0 0 0 var(--gaps-gap-02-s, 0.31vw); /* 16px / 25.6 = 0.625vw, 8px / 25.6 = 0.31vw */
+
+  align-items: center;
+  gap: var(--gaps-gap-02-s, 0.31vw); /* 8px / 25.6 = 0.31vw */
+  flex-shrink: 0;
+  border-radius: var(--radius-radi-full, 39vw); /* 999px / 25.6 = 39vw */
+  background: var(--surface-background-background, #ebe8ff);
+}
+.greenPill {
+  display: flex;
+  width: 7.1875vw;
+  height: 0.781vw; /* 20px / 25.6 */
+  /* padding: 0 var(--gaps-gap-01-xs, 0.156vw); 4px / 25.6 */
+
+  align-items: center;
+  gap: var(--gaps-gap-01-xs, 0.156vw); /* 4px / 25.6 */
+  border-radius: 0.938vw; /* 24px / 25.6 */
+  background: var(--risk-very-low-dark, #094535);
+}
+.lightGreenPill {
+  display: flex;
+  height: 0.781vw; /* 20px / 25.6 */
+  padding: 0 var(--gaps-gap-01-xs, 0.156vw); /* 4px / 25.6 */
+  align-items: center;
+  gap: var(--gaps-gap-01-xs, 0.156vw); /* 4px / 25.6 */
+  border-radius: 0.938vw; /* 24px / 25.6 */
+  background: var(--functional-positive-colors-main, #13bf91);
+  transition: width 0.3s ease;
+}
+.percentage {
+  color: var(--risk-very-low-dark, #094535);
+  text-align: right;
+  font-family: "Atkinson Hyperlegible";
+  font-size: var(--unit-4-numb-0520, 0.78125vw);
+  font-style: normal;
+  font-weight: 700;
+  line-height: var(--gaps-gap-06-l, 0.9375vw); /* 120% */
+}
+.percentageSign {
+  color: var(--risk-very-low-dark, #094535);
+  font-family: "Atkinson Hyperlegible";
+  font-size: var(--unit-4-numb-0520, 0.78125vw);
+  font-style: normal;
+  font-weight: 400;
+  line-height: var(--gaps-gap-06-l, 0.9375vw);
+}

@@ -1,0 +1,28 @@
+.overlay {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+  position: fixed;
+  top: 0px;
+  left: 0px;
+}
+
+.container {
+  display: flex;
+  width: 29.6875vw;
+  padding: var(--gaps-gap-none, 0px) var(--gaps-gap-04-m, 0.625vw)
+    var(--gaps-gap-04-m, 0.625vw) var(--gaps-gap-04-m, 0.625vw);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--gaps-gap-06-l, 0.9375vw);
+  background: white;
+  border-radius: 0.65vw;
+  box-shadow: 0px 0.2vw 0.5vw 0vw rgba(113, 109, 242, 0.3);
+}
+.title {
+
+}

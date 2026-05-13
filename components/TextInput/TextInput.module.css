@@ -1,0 +1,228 @@
+.textInput {
+  display: flex;
+  flex-direction: column;
+  width: 12.03125vw;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+/* The .noBorder class only removes the border when not active */
+.textInput.noBorder .inputWrapper {
+  border: none;
+}
+
+/* But if it's active, always show the border */
+.textInput.noBorder.active .inputWrapper {
+  border: 0.15625vw  solid var(--brand-primary, #6d69f2);
+  box-shadow: none;
+}
+
+.textInput.large {
+  width: 16.71875vw;
+}
+.textInput.m {
+  width: 6.25vw;
+}
+.textInput.xsmall {
+  width: 3.125vw;
+  height: 1.875vw;
+}
+.textInput.xsmallShort {
+  width: 3.125vw;
+  height: 1.40625vw;
+}
+
+.textInput.description {
+  width: 9.53125vw;
+  height: 2.8125vw;
+}
+.textInput.cadency {
+  width: 6.09375vw;
+  height: 1.40625vw;
+}
+.textInput.expert {
+  width: 21.40625vw;
+  height: 1.875vw;
+}
+.columnWrapper {
+  display: flex;
+  flex-direction: column;
+}
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 1.875vw;
+  border-radius: 0.6vw;
+  border: 0.15625vw solid #bbb9fa;
+  padding: var(--gaps-gap-02-s, 0.3125vw) var(--gaps-gap-02-s, 0.3125vw)
+    var(--gaps-gap-02-s, 0.3125vw) var(--gaps-gap-04-m, 0.625vw);
+  box-sizing: border-box;
+  background: #fff;
+}
+.rowWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.4vw;
+}
+
+.infoWrapper {
+  display: flex;
+  align-items: center; /* se vuoi allinearlo meglio */
+}
+
+.required {
+  color: var(--brand-secondary, #e567a6);
+  font-size: 1vw;
+  margin-right: 0.4vw;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+  margin-right: 0.4vw;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.inputWrapper input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 1vw;
+  color: #2d2c59;
+  outline: none;
+  min-width: 0;
+  padding: 0;
+  height: 2vw;
+}
+
+.textAlignRight .inputWrapper input,
+.textAlignRight .inputWrapper textarea {
+  text-align: right;
+}
+.description .inputWrapper input {
+  height: auto;
+  min-height: 1.2vw;
+  line-height: 1.2;
+  resize: none;
+  overflow: hidden;
+}
+
+.inputWrapper input::placeholder {
+  color: var(--text-functional-disabled, #adacbf);
+}
+
+.closeIcon {
+  margin-left: 0.4vw;
+  margin-right: 0.4vw;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.unit {
+  color: var(--text-functional-disabled, #adacbf);
+  font-size: 0.9vw;
+  margin-left: 0.2vw;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.tips {
+  font-family: "Atkinson Hyperlegible";
+  font-size: 0.703125vw;
+  font-weight: 400;
+  color: var(--text-secondary, #6b6a7a);
+  line-height: 1.2;
+  margin-top: 0.15625vw;
+  text-align: left;
+}
+
+.labelUnder {
+  display: block;
+
+  color: var(--text-functional-negative, #eb5e5e);
+  padding: 0.1vw 0.3vw;
+  font-size: 0.625vw;
+  font-family: "Atkinson Hyperlegible";
+  font-weight: 400;
+  line-height: 1;
+  width: fit-content;
+  box-sizing: border-box;
+  margin-left: 0.7vw;
+}
+
+.s .inputWrapper {
+  height: 1.40625vw;
+}
+.m .inputWrapper {
+  height: 1.875vw;
+  width: 6.25vw;
+  /* //TODO: sistema sta roba  */
+}
+.l .inputWrapper {
+  height: 2.5vw;
+}
+.xsmallShort .inputWrapper {
+  height: 1.40625vw;
+}
+.description .inputWrapper {
+  height: 2.8125vw;
+  width: 9.53125vw;
+  align-items: center;
+  padding-top: 0.2vw;
+}
+.expert .inputWrapper {
+  height: 1.875vw;
+  width: 21.40625vw;
+}
+
+.small .inputWrapper {
+  border-radius: 0.3125vw;
+}
+.full .inputWrapper {
+  border-radius: 999px;
+}
+
+/* States */
+.unfilled .inputWrapper {
+  border-color: var(--border-card, #ebe8ff);
+}
+.hover .inputWrapper {
+  border-color: var(--border-decorative-brand, #bbb9fa);
+}
+.active .inputWrapper {
+  border-color: var(--brand-primary, #6d69f2);
+  box-shadow: 0 0.25vw 0.5vw 0 var(--brand-brand-colors-light, #bbb9fa);
+}
+
+.error .inputWrapper {
+  border-color: var(--functional-negative, #eb5e5e);
+  box-shadow: 0 0.25vw 0.5vw 0 var(--functional-negative-colors-light, #f6abab);
+}
+.error .inputWrapper input {
+  color: var(--text-functional-negative, #eb5e5e);
+}
+
+.filled .inputWrapper {
+  border-color: #ebe8ff;
+}
+.inactive .inputWrapper {
+  border-color: #ebe8ff;
+  cursor: not-allowed;
+}
+.inactive .inputWrapper input {
+  color: var(--text-primary, #2D2C59);
+
+}
+.inactive .inputWrapper {
+  background: #f6f5ff;
+  border-color: #ebe8ff;
+}

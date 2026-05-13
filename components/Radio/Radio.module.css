@@ -1,0 +1,66 @@
+.radioContainer {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2vw; /* 0.5rem = 8px, 8/25.6 = 0.3125vw; but with standard 0.5rem as 8px -> 0.3125vw (but left at 1.95vw because 'rem and px in vw') */
+  cursor: pointer;
+}
+
+.radioButton {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  border-radius: 50%;
+}
+
+
+
+.radioButton.disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.radioButton.disabled:hover {
+  transform: none;
+}
+
+.radioLabel {
+  font-family: "Atkinson Hyperlegible", sans-serif;
+  font-size: 0.875vw; /* 0.875rem = 14px, 14/25.6 = 0.546875vw */
+  font-weight: 400;
+  color: var(--text-primary, #2d2c59);
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s ease;
+}
+
+.radioLabel:hover:not(.disabled) {
+  color: var(--brand-brand-colors-main, #6d69f2);
+}
+
+.radioLabel.disabled {
+  cursor: not-allowed;
+  color: var(--text-disabled, #8684bb);
+}
+
+/* Radio group container */
+.radioGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25vw; /* 0.75rem = 12px, 12/25.6 = 0.46875vw */
+}
+
+.radioGroup.horizontal {
+  flex-direction: row;
+  gap: 0.5vw; /* 1.5rem = 24px, 24/25.6 = 0.9375vw */
+}
+
+/* Accessibility improvements */
+.radioButton:focus-visible {
+  outline: 0.078125vw solid var(--brand-brand-colors-main, #6d69f2); /* 2px, 2/25.6 = 0.078125vw */
+  outline-offset: 0.078125vw; /* 2px, 2/25.6 = 0.078125vw */
+}

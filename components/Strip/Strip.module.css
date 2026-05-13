@@ -1,0 +1,139 @@
+.strip {
+  display: flex;
+  gap: 0.3125vw;
+  /* border-radius: 0.3125vw; */
+  width: 100%;
+  align-items: center;
+}
+
+.strip.heading.border-primary.borderBottom {
+  border-bottom: 0.125vw solid #ebe8ff;
+}
+.strip.heading.border-negative.borderBottom {
+  border-bottom: 0.125vw solid #fad3d3;
+}
+.strip.heading.border-positive.borderBottom {
+  border-bottom: 0.125vw solid #cef2e8;
+}
+
+.borderBottom {
+  border-bottom: 0.125vw solid #ebe8ff;
+}
+
+/* Size variants */
+
+.size-s {
+  padding: 0.125vw;
+  gap: 0.125vw;
+  min-height: 1.25vw;
+}
+
+.size-m {
+  padding: 0.3125vw;
+  gap: 0.3125vw;
+  min-height: 1.875vw;
+}
+
+.size-l {
+  padding: 0.625vw;
+  gap: 0.625vw;
+  min-height: 2.5vw;
+}
+
+/* Icon container */
+.iconContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Content area */
+.content {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: var(--text-primary, #2d2c59);
+  text-overflow: ellipsis;
+  font-family: "Atkinson Hyperlegible";
+  font-size: var(--unit-4-numb-0624, 0.625vw); /*  */
+  font-style: normal;
+  font-weight: 400;
+  line-height: var(--unit-4-numb-0728, 0.7813vw);
+}
+
+.withoutIcon .content {
+  overflow: hidden;
+  color: var(--text-primary, #2d2c59);
+  text-overflow: ellipsis;
+  font-family: "Atkinson Hyperlegible";
+  font-size: 0.625vw;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 0.7813vw;
+}
+
+/* TextInput container - positioned on the right */
+.textInputContainer {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+.withTextInput .content {
+  flex: 1;
+}
+
+/* SixDigits container - positioned on the right */
+.sixDigitsContainer {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+.withSixDigits .content {
+  flex: 1;
+}
+
+.rightIconAction {
+  margin-left: auto;
+}
+
+/* Action variant styles */
+.actionContainer {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+}
+
+/* No padding override for all sizes */
+.noPadding {
+  padding: 0 !important;
+}
+
+.fontSize-16 .content {
+  font-size: 0.625vw !important;
+}
+
+.fontSize-20 .content {
+  font-size: 0.78125vw !important;
+}
+
+/* Clickable strip styles */
+.clickable {
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+ 
+}
+
+.clickable:hover {
+  background-color: var(--surface-background-background, #ebe8ff);
+}
+
+.fontWeight-400 .content {
+  font-weight: 400 !important;
+}
+
+.fontWeight-700 .content {
+  font-weight: 700 !important;
+}

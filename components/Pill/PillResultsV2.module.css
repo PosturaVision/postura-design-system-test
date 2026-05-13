@@ -1,0 +1,148 @@
+.pillResults {
+  display: flex;
+  width: 5.625vw; /* 144px / 25.6 = 5.625vw */
+  height: var(--unit-4-numb-0936, 1.40625vw); /* 36px / 25.6 = 1.40625vw */
+  gap: var(--gaps-gap-01-xs, 0.15625vw); /* 4px / 25.6 = 0.15625vw */
+  align-items: center;
+}
+
+.s {
+  width: 5.625vw;
+}
+.xs {
+  width: 3.75vw;
+  gap: 0.1vw;
+}
+.pillResultsLabel {
+  color: var(--text-primary, #2d2c59);
+  font-family: "Atkinson Hyperlegible";
+  font-size: var(--unit-4-numb-0520, 0.78125vw);
+  font-style: normal;
+  font-weight: 400;
+  line-height: var(--gaps-gap-06-l, 0.9375vw); /* 120% */
+  min-width: 2.8125vw;
+}
+.pillResults.s .pillResultsLabel {
+  width: 1.171875vw;
+  min-width: 1.171875vw;
+}
+.pillResults.xs .pillResultsLabel {
+  width: 1.171875vw;
+  min-width: 1.171875vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pillResultsNumber {
+  text-align: right;
+  font-family: "Atkinson Hyperlegible";
+  font-size: 0.78125vw !important;
+  font-style: normal;
+  font-weight: 700;
+  line-height: var(--gaps-gap-06-l, 0.9375vw); /* 120% */
+  width: 1.875vw;
+  flex-shrink: 0;
+}
+.pillResults.xs .pillResultsNumber {
+  width: 0.9375vw;
+  min-width: 0.9375vw;
+  font-size: 0.625vw !important;
+  line-height: 0.78125vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Font size variants */
+.fontSize16 {
+  font-size: 0.625vw; /* Smaller font size */
+}
+
+.fontSize20 {
+  font-size: 0.78125vw; /* Default font size */
+}
+.pillResultsNumber.veryHigh {
+  color: var(--risk-high-dark, #1c17c0);
+}
+.pillResultsNumber.high {
+  color: var(--risk-high-dark, #a91c1c);
+}
+.pillResultsNumber.moderate {
+  color: var(--risk-high-dark, #8a4c16);
+}
+.pillResultsNumber.low {
+  color: var(--risk-high-dark, #8e6f12);
+}
+.pillResultsNumber.veryLow {
+  color: var(--risk-high-dark, #094535);
+}
+.pillResultsNumber.absent {
+  color: var(--risk-high-dark, #8684bb);
+}
+.pillResultsNumber.main {
+  color: var(--text-primary, #2d2c59);
+}
+.pillResults.veryHigh {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--risk-very-high-xlight, #cac8fa);
+}
+.pillResults.high {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--risk-high-xlight, #f7c3c3);
+}
+.pillResults.moderate {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--risk-moderate-xlight, #f7c79e);
+}
+.pillResults.low {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--risk-low-xlight, #f7df99);
+}
+.pillResults.veryLow {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--risk-very-low-xlight, #b6f2e1);
+}
+.pillResults.absent {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--surface-background-background, #ebe8ff);
+}
+.pillResults.veryHigh.border {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.078125vw solid var(--brand-brand-colors-main, #6d69f2);
+  background: var(--surface-background-background, #ebe8ff);
+}
+.pillResults.high.border {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.078125vw solid var(--risk-high-main, #eb5e5e);
+  background: var(--risk-high-tint, #ffe8e8);
+}
+.pillResults.moderate.border {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.078125vw solid var(--functional-warning-colors-main, #e88c3c);
+  background: var(--risk-moderate-tint, #fce9d9);
+}
+.pillResults.low.border {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.078125vw solid var(--risk-low-main, #e1af17);
+  background: var(--risk-low-tint, #fdf3d8);
+}
+.pillResults.veryLow.border {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.078125vw solid var(--risk-very-low-main, #13bf91);
+  background: var(--risk-very-low-tint, #ebfff9);
+}
+.pillResults.absent.border {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.078125vw solid var(--brand-neutral-colors-main, #8684bb);
+  background: var(--surface-background-background-lite, #f6f5ff);
+}
+.pillResultsActionTip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.colorCircle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

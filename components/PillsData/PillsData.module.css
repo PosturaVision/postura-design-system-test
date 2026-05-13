@@ -1,0 +1,197 @@
+.pillsData {
+  display: flex;
+  width: 3.125vw;
+  height: 1.875vw;
+  /* padding-right: 0.625vw; */
+  justify-content: center;
+  align-items: center;
+  gap: 0.15625vw;
+  flex-shrink: 0;
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--risk-high-xlight, #f7c3c3);
+}
+.pillsData.withIcon {
+  width: 4.6875vw;
+  justify-content: flex-start;
+}
+.pillsDataSmallLabel {
+  color: var(--risk-low-dark, #8e6f12);
+  font-family: "Atkinson Hyperlegible";
+  font-size: 0.78125vw;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 0.9375vw;
+}
+.pillsDataLabel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: "Atkinson Hyperlegible";
+  min-width: 1.875vw;
+  padding-left: 0.2vw;
+  padding-right: 0.2vw;
+  font-size: var(--unit-4-numb-0520, 0.78125vw);
+  font-style: normal;
+  font-weight: 700;
+  line-height: var(--gaps-gap-06-l, 0.9375vw); /* 120% */
+}
+.pillsDataLabel.veryHigh {
+  color: var(--risk-high-dark, #1c17c0);
+}
+.pillsDataLabel.high {
+  color: var(--risk-high-dark, #a91c1c);
+}
+.pillsDataLabel.moderate {
+  color: var(--risk-high-dark, #8a4c16);
+}
+.pillsDataLabel.low {
+  color: var(--risk-high-dark, #8e6f12);
+}
+.pillsDataLabel.veryLow {
+  color: var(--risk-high-dark, #094535);
+}
+.pillsDataLabel.absent {
+  color: var(--risk-high-dark, #8684bb);
+}
+.pillsData.main {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--surface-background-card, #fff);
+}
+.pillsData.veryHigh {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--risk-very-high-xlight, #cac8fa);
+}
+.pillsData.high {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--risk-high-xlight, #f7c3c3);
+}
+.pillsData.moderate {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--risk-moderate-xlight, #f7c79e);
+}
+.pillsData.low {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--risk-low-xlight, #f7df99);
+}
+.pillsData.veryLow {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--risk-very-low-xlight, #b6f2e1);
+}
+.pillsData.absent {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--surface-background-background, #ebe8ff);
+}
+.pillsData.veryHigh.border {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid var(--brand-brand-colors-main, #6d69f2);
+  background: var(--surface-background-background, #ebe8ff);
+}
+.pillsData.high.border {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid var(--risk-high-main, #eb5e5e);
+  background: var(--risk-high-tint, #ffe8e8);
+}
+.pillsData.moderate.border {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid var(--functional-warning-colors-main, #e88c3c);
+  background: var(--risk-moderate-tint, #fce9d9);
+}
+.pillsData.low.border {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid var(--risk-low-main, #e1af17);
+  background: var(--risk-low-tint, #fdf3d8);
+}
+.pillsData.veryLow.border {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid var(--risk-very-low-main, #13bf91);
+  background: var(--risk-very-low-tint, #ebfff9);
+}
+.pillsData.absent.border {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid var(--brand-neutral-colors-main, #8684bb);
+  background: var(--surface-background-background-lite, #f6f5ff);
+}
+.pillsData.main.border {
+  border-radius: var(--radius-radi-full, 999px);
+border: 0.15625vw solid var(--border-card, #ebe8ff);
+background: var(--surface-background-card, #fff);
+}
+
+/* hover */
+.pillsData.veryLow.hover {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid
+    var(--risk-very-low-main, #13bf91);
+  background: var(--risk-very-low-xlight, #b6f2e1);
+}
+.pillsData.low.hover {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid var(--risk-low-main, #e1af17);
+  background: var(--risk-low-xlight, #f7df99);
+}
+.pillsData.moderate.hover {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid
+    var(--risk-moderate-main, #e88c3c);
+  background: var(--risk-moderate-xlight, #f7c79e);
+}
+.pillsData.high.hover {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid var(--risk-high-main, #eb5e5e);
+  background: var(--risk-high-xlight, #f7c3c3);
+}
+.pillsData.veryHigh.hover {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid
+    var(--risk-very-high-main, #6d69f2);
+  background: var(--risk-very-high-xlight, #cac8fa);
+}
+
+/* active */
+.pillsData.veryLow.active {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid
+    var(--risk-very-low-main, #13bf91);
+  background: var(--risk-very-low-xlight, #b6f2e1);
+  box-shadow: var(--unit-numb-none, 0) var(--unit-4-numb-028, 0.3125vw)
+    var(--unit-4-numb-0520, 0.78125vw) var(--unit-numb-none, 0)
+    var(--risk-very-low-xlight, #b6f2e1);
+}
+.pillsData.low.active {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid var(--risk-low-main, #e1af17);
+  background: var(--risk-low-xlight, #f7df99);
+  box-shadow: var(--unit-numb-none, 0) var(--unit-4-numb-028, 0.3125vw)
+    var(--unit-4-numb-0520, 0.78125vw) var(--unit-numb-none, 0)
+    var(--risk-low-xlight, #f7df99);
+}
+.pillsData.moderate.active {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid
+    var(--risk-moderate-main, #e88c3c);
+  background: var(--risk-moderate-xlight, #f7c79e);
+
+  /* active/warning */
+  box-shadow: var(--unit-numb-none, 0) var(--unit-4-numb-028, 0.3125vw)
+    var(--unit-4-numb-0520, 0.78125vw) var(--unit-numb-none, 0)
+    var(--functional-warning-colors-light, #f3ba89);
+}
+.pillsData.high.active {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid var(--risk-high-main, #eb5e5e);
+  background: var(--risk-high-xlight, #f7c3c3);
+  /* active/destructive */
+  box-shadow: var(--unit-numb-none, 0) var(--unit-4-numb-028, 0.3125vw)
+    var(--unit-4-numb-0520, 0.78125vw) var(--unit-numb-none, 0)
+    var(--functional-negative-colors-light, #f6abab);
+}
+.pillsData.veryHigh.active {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 0.15625vw solid
+    var(--risk-very-high-main, #6d69f2);
+  background: var(--risk-very-high-xlight, #cac8fa);
+  box-shadow: var(--unit-numb-none, 0) var(--unit-4-numb-028, 0.3125vw)
+    var(--unit-4-numb-0520, 0.78125vw) var(--unit-numb-none, 0)
+    var(--risk-very-high-xlight, #cac8fa);
+}

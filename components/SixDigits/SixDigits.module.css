@@ -1,0 +1,94 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3125vw;
+  position: relative;
+}
+
+.container {
+  display: flex;
+  gap: 0.3125vw;
+  align-items: center;
+}
+
+.digitInput {
+  width: 2.5vw;
+  height: 2.5vw;
+  border: 0.078125vw solid #e5e7eb;
+  border-radius: 0.3125vw;
+  text-align: center;
+  font-size: 0.625vw;
+  font-weight: 600;
+  font-family: inherit;
+  background-color: #ffffff;
+  color: #111827;
+  transition: all 0.2s ease;
+  outline: none;
+  cursor: text;
+  box-sizing: border-box;
+}
+
+.digitInput:focus {
+  border-color: #8b5cf6;
+}
+
+.digitInput.active {
+  border-color: #8b5cf6;
+}
+
+.digitInput:disabled {
+  background-color: #f9fafb;
+  color: #9ca3af;
+  cursor: not-allowed;
+  border-color: #e5e7eb;
+}
+
+.digitInput.error {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 0.117188vw rgba(239, 68, 68, 0.1);
+}
+
+.digitInput.error:focus {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 0.117188vw rgba(239, 68, 68, 0.1);
+}
+
+/* Size variants */
+.s .digitInput {
+  width: 1.875vw;
+  height: 1.875vw;
+  font-size: 0.546875vw;
+}
+
+.m .digitInput {
+  width: 2.1875vw;
+  height: 2.1875vw;
+  font-size: 0.625vw;
+}
+
+.l .digitInput,
+.large .digitInput {
+  width: 2.5vw;
+  height: 2.5vw;
+  font-size: 0.703125vw;
+}
+
+/* Error state for container */
+.error .digitInput {
+  border-color: #ef4444;
+}
+
+/* Label under styles - positioned absolutely to not affect layout */
+.labelUnder {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  font-size: 0.46875vw;
+  color: #6b7280;
+  margin-top: 0.15625vw;
+  white-space: nowrap;
+}
+
+.labelUnder.error {
+  color: #ef4444;
+}

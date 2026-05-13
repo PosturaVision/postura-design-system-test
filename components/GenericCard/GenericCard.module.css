@@ -1,0 +1,133 @@
+.genericCard {
+  display: flex;
+  width: auto;
+  height: 100%;
+  padding: var(--gaps-gap-02-s, 0.3125vw) var(--gaps-gap-06-l, 0.9375vw)
+    var(--gaps-gap-06-l, 0.9375vw) var(--gaps-gap-06-l, 0.9375vw);
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 1.5625vw;
+  position: relative;
+}
+/* =========================
+   BORDER + VARIANTS
+========================= */
+.border-default {
+  border-radius: 1.40625vw;
+  border: 0.15625vw solid #ebe8ff;
+  background: #fff;
+}
+
+.border-main {
+  border-radius: 1.40625vw;
+  border: 0.15625vw solid var(--border-card, #ebe8ff);
+  background: #f6f5ff;
+}
+
+.border-negative {
+  border-radius: 1.40625vw;
+  border: 0.15625vw solid #fad3d3;
+  background: #ffe8e8;
+}
+
+.border-positive {
+  border-radius: 1.40625vw;
+  border: 0.15625vw solid #cef2e8;
+  background: #ebfff9;
+}
+
+/* =========================
+     NOBORDER + VARIANTS
+     (Sempre sfondo bianco, cambia solo la shadow)
+  ========================= */
+.noborder-default {
+  border-radius: 1.40625vw;
+  border: none;
+  background: #fff;
+  box-shadow: 0vw 0.3125vw 0.9375vw 0vw #d8d7fd;
+}
+
+.noborder-main {
+  border-radius: 1.40625vw;
+  border: none;
+  background: #fff;
+  box-shadow: 0vw 0.3125vw 0.9375vw 0vw #d8d7fd;
+}
+
+.noborder-negative {
+  border-radius: 1.40625vw;
+  border: none;
+  background: #fff;
+  box-shadow: 0vw 0.3125vw 0.9375vw 0vw #fad3d3;
+}
+
+.noborder-positive {
+  border-radius: 1.40625vw;
+  border: none;
+  background: #fff;
+  box-shadow: 0vw 0.3125vw 0.9375vw 0vw #cef2e8;
+}
+
+/* =========================
+     RADIUS SIZES
+  ========================= */
+.genericCard--small {
+  border-radius: 0.625vw;
+}
+
+.genericCard--medium {
+  border-radius: 0.9375vw;
+}
+
+.genericCard--large {
+  border-radius: 1.40625vw;
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  gap: 0.625vw;
+  justify-content: space-between;
+}
+
+.topHeading {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-primary, #2d2c59);
+  margin: 0;
+}
+
+.graphicBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.iconToggle {
+  position: absolute;
+  top: 0.8333vw; /* 16px equivalent */
+  right: 0.4688vw;
+  z-index: 1;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 0.3125vw;
+  flex: 1;
+}
+
+.mainButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: auto;
+}

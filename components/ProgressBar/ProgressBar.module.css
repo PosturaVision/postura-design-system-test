@@ -1,0 +1,32 @@
+/* ProgressBar.module.css */
+.progressContainer {
+  display: flex;
+  align-items: center;
+  width: 90%;
+  height: 1vw;
+  background: #e3e2fd;
+  border-radius: 999px;
+  border: 0.3125vw solid var(--border-decorative-neutral-lite, #f6f5ff);
+  overflow: hidden;
+}
+
+.progressContainer--pill {
+  width: 7.03125vw;
+  height: 1.40625vw;
+  background: #e3e2fd;
+  border-radius: 39vw;
+  border: 0.3125vw solid var(--border-decorative-neutral-lite, #f6f5ff);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.progressFill {
+  height: 100%;
+  background: #5f8dfa;
+  border-radius: 999px 999px 999px 999px;
+  transition: flex-basis 0.3s ease-in-outs;
+}
+
+.progressFill--hundred {
+  background: #13bf91;
+}

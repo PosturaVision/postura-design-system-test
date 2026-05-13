@@ -1,0 +1,14 @@
+.mainContainer {
+  display: flex;
+  padding: 0.08vw 0.31vw 0.63vw 0.31vw; /* 2px 8px 16px 8px */
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 0.63vw; /* 16px */
+  border: 0.08vw solid #EBE8FF; /* 2px */
+  background: #FFF;
+  box-shadow: 0vw 0.31vw 0.78vw 0vw #BBB9FA; /* 0px 8px 20px 0px */
+  border-radius: var(--radius-radi-03-m, 0.63vw); /* 16px */
+  border: var(--unit-numb-002, 0.08vw) solid var(--border-card, #EBE8FF);
+  background: var(--surface-Inverse, #FFF);
+  box-shadow: var(--unit-numb-none, 0) var(--unit-4-numb-028, 0.31vw) var(--unit-4-numb-0520, 0.78vw) var(--unit-numb-none, 0) var(--brand-brand-colors-light, #BBB9FA);
+}

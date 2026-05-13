@@ -1,0 +1,145 @@
+.mainContainer {
+  display: flex;
+  width: 1.40625vw;
+  height: 1.40625vw;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.actionTip {
+  border: none;
+  outline: none;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  text-decoration: none;
+  padding: 0;
+  margin: 0;
+}
+
+.iconContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Stili per lo stato disabled */
+.disabled {
+  color: #a19fcc;
+}
+.primary {
+  color: #2d2c59;
+}
+/* Stili per le varianti */
+.primary {
+  color: #2d2c59;
+}
+.primary svg path {
+  fill: #2d2c59;
+}
+
+.negative {
+  color: #2d2c59;
+}
+.negative svg path {
+  fill: #2d2c59;
+}
+
+.positive {
+  color: #2d2c59;
+}
+.positive svg path {
+  fill: #2d2c59;
+}
+
+.warning {
+  color: #2d2c59;
+}
+.warning svg path {
+  fill: #2d2c59;
+}
+
+.caution {
+  color: #2d2c59;
+}
+.caution svg path {
+  fill: #2d2c59;
+}
+
+/* Hover states for icons when container is hovered */
+.mainContainer.primary.hover .actionTip svg path {
+  fill: #6d69f2;
+}
+
+.mainContainer.negative.hover .actionTip svg path {
+  fill: #eb5e5e;
+}
+
+.mainContainer.positive.hover .actionTip svg path {
+  fill: #13bf91;
+}
+
+.mainContainer.warning.hover .actionTip svg path {
+  fill: #e88c3c;
+}
+
+.mainContainer.caution.hover .actionTip svg path {
+  fill: #edbf37;
+}
+
+.mainContainer.primary.hover {
+  border-radius: 999px;
+  background: #d8d7fd;
+}
+.mainContainer.negative.hover {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--functional-negative-colors-xlight, #fad3d3);
+}
+.mainContainer.positive.hover {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--functional-positive-colors-xlight, #cef2e8);
+}
+.mainContainer.warning.hover {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--risk-moderate-xlight, #fce9d9);
+}
+.mainContainer.caution.hover {
+  border-radius: var(--radius-radi-full, 999px);
+  background: var(--risk-low-xlight, #fdf3d8);
+}
+
+/* Tooltip styles */
+.tooltipContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.63vw;
+  width: 100%;
+}
+
+.tooltipTitle {
+  font-family: "Atkinson Hyperlegible";
+  font-size: 0.7813vw;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 0.9375vw;
+  color: inherit;
+  text-align: center;
+}
+
+.tooltipText {
+  font-family: "Atkinson Hyperlegible";
+  font-size: 0.625vw;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 0.7813vw;
+  color: inherit;
+  text-align: center;
+}

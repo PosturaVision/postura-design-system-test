@@ -1,0 +1,109 @@
+.stepperElement {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 2px solid #e5e7eb;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  position: relative;
+}
+
+.stepperElement.default {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 3px solid var(--border-card, #ebe8ff);
+  width: 1.875vw;
+  height: 1.875vw;
+}
+
+.stepperElement.disabled {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 3px solid var(--border-card, #ebe8ff);
+  width: 1.875vw;
+  height: 1.875vw;
+}
+
+.stepperElement.hover {
+  width: 2.265625vw;
+  height: 2.265625vw;
+  flex-shrink: 0;
+  border-radius: var(--radius-radi-full, 999px);
+  border: 4px solid var(--brand-brand-colors-mid, #9491f6);
+}
+.stepperElement.active {
+  width: 2.265625vw;
+  height: 2.265625vw;
+  flex-shrink: 0;
+  border-radius: var(--radius-radi-full, 999px);
+  border: 4px solid var(--brand-brand-colors-main, #6d69f2);
+  border-color: #9491f6;
+  background-color: #9491f6;
+}
+
+.stepperElement.completed {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 3px solid var(--functional-positive-colors-xlight, #cef2e8);
+  width: 1.875vw;
+  height: 1.875vw;
+  flex-shrink: 0;
+}
+.stepperElement.completedHover {
+  width: 2.265625vw;
+  height: 2.265625vw;
+  flex-shrink: 0;
+  border-radius: var(--radius-radi-full, 999px);
+  border: 4px solid var(--brand-brand-colors-mid, #9491f6);
+}
+.stepperElement.completedActive {
+  border-radius: var(--radius-radi-full, 999px);
+  border: 4px solid var(--brand-brand-colors-main, #6d69f2);
+  width: 2.265625vw;
+  height: 2.265625vw;
+  flex-shrink: 0;
+}
+
+.iconContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.iconContainer svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Icon states */
+.iconContainer.default svg {
+  fill: var(--text-text-colors-secondary, #6b7280);
+}
+
+.iconContainer.disabled svg {
+  fill: var(--text-text-colors-disabled, #9ca3af);
+}
+
+.iconContainer.hover svg {
+  fill: var(--brand-brand-colors-mid, #9491f6);
+}
+
+.iconContainer.active svg {
+  fill: #ffffff;
+}
+
+.iconContainer.completed svg {
+  fill: var(--functional-positive-colors-main, #10b981);
+}
+
+.iconContainer.completedHover svg {
+  fill: var(--brand-brand-colors-mid, #9491f6);
+}
+
+.iconContainer.completedActive svg {
+  fill: #ffffff;
+}

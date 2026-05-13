@@ -1,0 +1,267 @@
+.iconToggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.15625vw;
+  transition: all 0.15s;
+  cursor: pointer;
+  padding: 0;
+  outline: none;
+  position: relative;
+  border: none;
+  font-family: "Atkinson Hyperlegible";
+  font-size: 0.78125vw;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 0.9375vw;
+  background: transparent;
+  width: 1.875vw;
+  height: 1.875vw;
+  flex-shrink: 0;
+}
+
+.iconToggle:focus {
+  outline: none;
+}
+
+.iconToggle:focus-visible {
+  outline: none;
+}
+
+.iconToggle svg {
+  align-items: center;
+  justify-content: center;
+  display: block;
+  outline: none;
+}
+
+/* =========================
+   PRIMARY (MAIN)
+   ========================= */
+.primary {
+  color: #bdbbdc;
+}
+.primary svg path {
+  fill: #bdbbdc;
+}
+.primary.hover,
+.primary:where(:hover, :focus-visible) {
+  color: #a19fcc;
+}
+.primary.hover svg path,
+.primary:where(:hover, :focus-visible) svg path {
+  fill: #a19fcc;
+}
+.primary.active,
+.primary.activeHover {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+.primary.active svg path {
+  fill: #6d69f2;
+  filter: drop-shadow(0 0.15625vw 0.625vw #d8d7fd);
+}
+.primary.activeHover svg path {
+  fill: #9491f6;
+  filter: drop-shadow(0 0.15625vw 0.625vw #d8d7fd);
+}
+
+/* =========================
+   SECONDARY
+========================= */
+.secondary {
+  color: #bdbbdc;
+}
+.secondary svg path {
+  fill: #bdbbdc;
+}
+.secondary.hover,
+.secondary:where(:hover, :focus-visible) {
+  color: #a19fcc;
+}
+.secondary.hover svg path,
+.secondary:where(:hover, :focus-visible) svg path {
+  fill: #a19fcc;
+}
+.secondary.active,
+.secondary.activeHover {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+.secondary.active svg path {
+  fill: #e567a6;
+}
+.secondary.activeHover svg path {
+  fill: #ec8cbc;
+}
+
+/* =========================
+   negative (DANGER)
+========================= */
+.negative {
+  color: #bdbbdc;
+}
+.negative svg path {
+  fill: #bdbbdc;
+}
+.negative.hover,
+.negative:where(:hover, :focus-visible) {
+  color: #a19fcc;
+}
+.negative.hover svg path,
+.negative:where(:hover, :focus-visible) svg path {
+  fill: #a19fcc;
+}
+.negative.active,
+.negative.activeHover {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+.negative.active svg path {
+  fill: #eb5e5e;
+}
+.negative.activeHover svg path {
+  fill: #f18485;
+}
+
+/* =========================
+   positive (POSITIVE)
+========================= */
+.positive {
+  color: #bdbbdc;
+}
+.positive svg path {
+  fill: #bdbbdc;
+}
+.positive.hover,
+.positive:where(:hover, :focus-visible) {
+  color: #a19fcc;
+}
+.positive.hover svg path,
+.positive:where(:hover, :focus-visible) svg path {
+  fill: #a19fcc;
+}
+.positive.active,
+.positive.activeHover {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+.positive.active svg path {
+  fill: #13bf91;
+  filter: drop-shadow(0 0.15625vw 0.625vw #cef2e8);
+}
+.positive.activeHover svg path {
+  fill: #62d9b9;
+  filter: drop-shadow(0 0.15625vw 0.625vw #cef2e8);
+}
+
+/* =========================
+   WARNING
+========================= */
+.warning {
+  color: #bdbbdc;
+}
+.warning svg path {
+  fill: #bdbbdc;
+}
+.warning.hover,
+.warning:where(:hover, :focus-visible) {
+  color: #a19fcc;
+}
+.warning.hover svg path,
+.warning:where(:hover, :focus-visible) svg path {
+  fill: #a19fcc;
+}
+.warning.active,
+.warning.activeHover {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+.warning.active svg path {
+  fill: #e88c3c;
+  filter: drop-shadow(0 0.15625vw 0.625vw #fce9d9);
+}
+.warning.activeHover svg path {
+  fill: #eda363;
+  filter: drop-shadow(0 0.15625vw 0.625vw #fce9d9);
+}
+
+/* =========================
+   TEXT (BLACK/BLUE)
+========================= */
+.text {
+  color: #bdbbdc;
+}
+.text svg path {
+  fill: #bdbbdc;
+}
+.text.hover,
+.text:where(:hover, :focus-visible) {
+  color: #a19fcc;
+}
+.text.hover svg path,
+.text:where(:hover, :focus-visible) svg path {
+  fill: #a19fcc;
+}
+.text.active,
+.text.activeHover {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+.text.active svg path {
+  fill: #2d2c59;
+  filter: drop-shadow(0 0.15625vw 0.625vw #ebe8ff);
+}
+.text.activeHover svg path {
+  fill: #44428d;
+  filter: drop-shadow(0 0.15625vw 0.625vw #ebe8ff);
+}
+
+/* =========================
+   INFO
+========================= */
+.info {
+  color: #bdbbdc;
+}
+.info svg path {
+  fill: #bdbbdc;
+}
+.info.hover,
+.info:where(:hover, :focus-visible) {
+  color: #a19fcc;
+}
+.info.hover svg path,
+.info:where(:hover, :focus-visible) svg path {
+  fill: #a19fcc;
+}
+.info.active,
+.info.activeHover {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+.info.active svg path {
+  fill: #5f8dfa;
+  filter: drop-shadow(0 0.15625vw 0.625vw #e3ebff);
+}
+.info.activeHover svg path {
+  fill: #89abfc;
+  filter: drop-shadow(0 0.15625vw 0.625vw #e3ebff);
+}
+
+/* =========================
+   DISABLED STATE
+========================= */
+.disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.disabled svg path {
+  fill: #adacbf;
+}

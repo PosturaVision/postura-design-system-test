@@ -1,0 +1,44 @@
+.statusPill {
+  display: flex;
+  min-width: var(--unit-4-numb-35180, 7.03125vw);
+  height: var(--unit-4-numb-0936, 1.40625vw);
+  padding: 0 var(--gaps-gap-none, 0);
+  align-items: center;
+  gap: var(--gaps-gap-01-xs, 0.15625vw);
+  border-radius: var(--radius-radi-full, 39vw);
+  background: var(--surface-background-background-lite, #f6f5ff);
+  justify-content: center;
+  align-items: center;
+}
+
+.statusPill.error {
+  background: #fad3d3;
+}
+
+.statusPill.warning {
+  background: #fce9d9;
+}
+
+.statusPill.success {
+  background: #cef2e8;
+}
+.statusPillLabel {
+  flex: 1 0 0;
+  color: var(--text-primary, #2d2c59);
+  font-family: "Atkinson Hyperlegible";
+  font-size: 0.625vw;
+  font-style: normal;
+  font-weight: 400;
+  line-height: var(--unit-4-numb-0520, 0.78125vw);
+}
+.statusPillIcon {
+  display: flex;
+}
+
+.fontSize-16 .statusPillLabel {
+  font-size: 0.625vw !important;
+}
+
+.fontSize-20 .statusPillLabel {
+  font-size: 0.7813vw !important;
+}

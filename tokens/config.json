@@ -1,0 +1,17 @@
+{
+    "source": ["./tokens.json"],
+    "platforms": {
+      "css": {
+        "transformGroup": "css",
+        "buildPath": "./build/css/",
+        "files": [{
+          "destination": "theme-postura.css",
+          "format": "css/variables",
+          "options": {
+            "selector": ":root[data-theme='postura']"
+          }
+        }]
+      }
+    }
+}
+  
